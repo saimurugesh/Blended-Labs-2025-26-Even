@@ -2,9 +2,8 @@
 
 ## Author
 
-* **Name**: ________________________________
-* **Register Number**: _____________________
-* **Date of Submission**: __________________
+* **Name**: SAIMURUGESH N S
+* **Register Number**: 212225060240
 
 ---
 
@@ -96,22 +95,25 @@ Test the database server by connecting to it locally or remotely and performing 
 
 ### Screenshot 1: EC2 Instance for Database Server
 
-(Insert Screenshot Here)
+<img width="777" height="341" alt="image" src="https://github.com/user-attachments/assets/e3b6814d-12fe-436e-b9a7-2545569ecd92" />
+
 
 ---
 
 ### Screenshot 2: Database Service Running
 
-(Insert Screenshot Here)
+<img width="777" height="375" alt="image" src="https://github.com/user-attachments/assets/67bdc7d9-02f1-4475-bdeb-4671c50d153c" />
+
 
 ---
 
 ### Screenshot 3: Sample Database and Table
 
-(Insert Screenshot Here)
+<img width="685" height="433" alt="image" src="https://github.com/user-attachments/assets/be333e8b-09b6-4cc8-bb82-f359176c6b3b" />
+
 
 ---
 
 ## Result
 
-This experiment demonstrated how to build a database server in AWS using an EC2 instance. By installing and configuring a DBMS, creating a sample database, and testing connectivity, the fundamentals of hosting and managing a cloud-based database server were underst
+This experiment demonstrated how to build a database server in AWS using an EC2 instance. By installing and configuring a DBMS, creating a sample database, and testing connectivity, the fundamentals of hosting and managing a cloud-based database server were understand
