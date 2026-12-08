@@ -3,8 +3,8 @@
 ## Title
 
 Scale and Load Balance Your Architecture
-Author : your name   Reg no : yours   Date :
-
+Author : SAIMUREUGESH N S 
+Reg no : 212225060240
 ---
 
 ## Objective
@@ -72,6 +72,14 @@ Describe step-by-step how you performed this experiment in your own words.
 
 ## Output Screenshots 
 
+1.
+<img width="734" height="370" alt="image" src="https://github.com/user-attachments/assets/3a349bf1-3f83-43a3-83ce-e5aafe613c90" />
+
+2.
+<img width="747" height="334" alt="image" src="https://github.com/user-attachments/assets/93e01e44-a414-4e3b-9109-422ec213ae19" />
+
+3.
+<img width="779" height="338" alt="image" src="https://github.com/user-attachments/assets/083f1f83-6bb0-444f-85ae-4e1fc56516ce" />
 
 ---
 
