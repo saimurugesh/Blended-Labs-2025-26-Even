@@ -2,9 +2,8 @@
 
 ## Author
 
-* **Name**: ________________________________
-* **Register Number**: _____________________
-* **Date of Submission**: __________________
+* **Name**: SAIMURUGESH N S
+* **Register Number**: 212225060240
 
 ---
 
@@ -110,19 +109,21 @@ Terminate the EC2 instance after completing the experiment to avoid unnecessary 
 
 ### Screenshot 1: EC2 Dashboard / Instance List
 
-(Insert Screenshot Here)
+<img width="751" height="371" alt="image" src="https://github.com/user-attachments/assets/1c573390-6094-40cd-bf47-0b865a67eb85" />
+
 
 ---
 
 ### Screenshot 2: SSH Connection to Instance
+<img width="763" height="279" alt="image" src="https://github.com/user-attachments/assets/33360ad9-ed1c-446e-b165-b067fc9e5d3c" />
 
-(Insert Screenshot Here)
+
 
 ---
 
 ### Screenshot 3: Instance Monitoring / Status
 
-(Insert Screenshot Here)
+<img width="736" height="422" alt="image" src="https://github.com/user-attachments/assets/614e184a-c1e8-4add-ac3c-266af15a388b" />
 
 ---
 
