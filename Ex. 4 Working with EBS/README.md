@@ -2,10 +2,8 @@
 
 ## Author
 
-* **Name**: ________________________________
-* **Register Number**: _____________________
-* **Date of Submission**: __________________
-
+* **Name**: SAIMURUGESH N S
+* **Register Number**: 212225060240
 ---
 
 ## Objective
@@ -92,19 +90,20 @@ Reboot the EC2 instance and verify that the data stored in the EBS volume is sti
 
 ### Screenshot 1: EBS Volume Created
 
-(Insert Screenshot Here)
+
 
 ---
 
 ### Screenshot 2: EBS Volume Attached to EC2
 
-(Insert Screenshot Here)
+
 
 ---
 
 ### Screenshot 3: Mounted Volume with Data
 
-(Insert Screenshot Here)
+<img width="1582" height="836" alt="Screenshot 2026-11-23 150204" src="https://github.com/user-attachments/assets/77ce09bb-ec59-411b-9681-b65858f5623d" />
+
 
 ---
 
